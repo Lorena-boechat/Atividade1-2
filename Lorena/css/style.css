@@ -1,0 +1,38 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8ecf8;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    text-align: center;
+    color: #f36ae1;
+    margin-top: 20px;
+    -webkit-text-stroke-width: 1px;
+    -webkit-text-stroke-color: black;
+}
+
+.cantoras-lista {
+    list-style-type: none;
+    padding: 0;
+    margin: 20px;
+}
+
+.cantora-item {
+    background-color: #f5cce9;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+}
+
+.cantora-item h2 {
+    color: #000000;
+    margin-bottom: 10px;
+}
+
+.cantora-item p {
+    color: #000000;
+    font-size: 1em;
+}
